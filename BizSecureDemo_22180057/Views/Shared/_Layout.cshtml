@@ -11,6 +11,9 @@
         <div class="container">
             <a class="navbar-brand" asp-controller="Home" asp-action="Index">BizSecureDemo</a>
             <div class="d-flex gap-2">
+
+                <a class="btn btn-outline-info btn-sm" asp-controller="Search" asp-action="Index">Търсене</a>
+
                 @if (User.Identity?.IsAuthenticated ?? false)
                 {
                     <a class="btn btn-outline-light btn-sm" asp-controller="Home" asp-action="Index">Landing</a>

@@ -1,0 +1,15 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model List<BizSecureDemo_22180057.Models.Order>
+<h4>Search results</h4>
+<ul class="list-group">
+    @foreach (var o in Model)
+    {
+        <li class="list-group-item">
+            #@o.Id - @o.Title
+        </li>
+    }
+</ul>
